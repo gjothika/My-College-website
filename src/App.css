@@ -1,0 +1,36 @@
+.container-fluid{
+  /* background-color: yellow; */
+  padding: 10px 0px;
+}
+
+.second-navbar {
+  background-color: #fff200;
+  padding: 8px 0;
+}
+.btn {
+  margin-right:70px;
+  padding: 10px 20px;
+}
+h1{
+  padding-left: 50px;
+}
+.h1{
+  text-align: center;
+}
+h5{
+  text-align: center;
+}
+.form-control{
+  background-color:rgb(240, 237, 237);
+  padding: 15px;
+  
+}
+.contact{
+  text-align: center;
+  margin-top: 30px;
+}
+.card-body{
+  text-align: center;
+}
+
+
